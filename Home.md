@@ -1,0 +1,8 @@
+#lesco traductor 
+
+resumen 
+
+
+
+
+nombres 
