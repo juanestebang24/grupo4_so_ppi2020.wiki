@@ -1,6 +1,4 @@
-#lesco traductor 
-
-resumen 
+#Equipo - Integrantes
 
 
 
