@@ -19,3 +19,7 @@ Identificación de los interesados: Para las personas que sean sordo mudas y las
 
 Visión del producto: Darnos un mecanismo con el cual las personas sordo mudas y las que no lo sean tengan una forma con la cual se puedan comunicar y así poder hacer que estas personas no se sientan tan excluidos y puedan tener un poco más de valor sin importar su falta del habla 
 
+validación:
+
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/Validacion2.jpg?raw=true)
+
