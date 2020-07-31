@@ -2,6 +2,7 @@
 
 
 ## Validación de usuario
+(https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/validacio.jpg)
 
 ## Descripción de los interesados, Tablero de Visión del Producto
 
