@@ -8,7 +8,7 @@
 En la actualidad se observa que hay dificultad para establecer una comunicación entre una persona sordo muda con otra persona que no lo es, lo cual genera discriminación, aislamiento, rechazo por las personas que lo rodean esto lleva a la que la persona no tenga una buena comunicación con las personas que no manejan el lenguaje de señas.
 
 
-
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/cuadro1.PNG)
 
 
 ## Identificación de los interesados: 
