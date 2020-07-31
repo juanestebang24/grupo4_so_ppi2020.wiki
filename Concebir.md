@@ -7,6 +7,18 @@
 ## Declaración de la situación del problema: 
 En la actualidad se observa que hay dificultad para establecer una comunicación entre una persona sordo muda con otra persona que no lo es, lo cual genera discriminación, aislamiento, rechazo por las personas que lo rodean esto lleva a la que la persona no tenga una buena comunicación con las personas que no manejan el lenguaje de señas.
 
+
+Nombre 	Estudiante
+
+Función 	Administrador del sistema
+Revelancia 	Alta
+Rol en el sistema	Administrador 
+Responsabilidades 	Monitorear la pagina web y estar atento a las inquietudes de los usuarios y mantener la pagina en buenas condiciones.
+Conocimientos 	Saber y tener cocimiento de html y java o diferentes plataformas web ,para llevar acabo esta funcion.
+disponibilidad	Estar haciendo monitore constantemente 
+Objetivo 	Tener en operacion el sistema para poder tener la facilidad del aprendizaje 
+
+
 ## Identificación de los interesados: 
 Para las personas que sean sordo mudas y las personas que no lo sean, pero deseen comunicarse con aquellas que sí sean sordo mudas.
 
