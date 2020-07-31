@@ -1,5 +1,4 @@
-
- # Equipo - Integrantes
+# LESCO TRADUCTOR 
 
 
 
