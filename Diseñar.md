@@ -2,6 +2,7 @@
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/historia%20de%20usuario%20y%20cricterio%20de%20aceptacion.PNG)
 
 ## Mapa de historia de usuario
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/mapa.PNG)
 
 
 
