@@ -15,6 +15,7 @@ https://marvelapp.com/prototype/79676hg/screen/71514304
 
 ## OOUX
 ## Flujo de tareas por funcionalidades
+## Implementar prototipo de alta fidelidad
 
 
 
