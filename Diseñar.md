@@ -14,7 +14,10 @@ https://marvelapp.com/prototype/79676hg/screen/71514304
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/validacio.jpg)
 
 ## OOUX
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/OOUX.jpeg)
+
 ## Flujo de tareas por funcionalidades
+
 ## Implementar prototipo de alta fidelidad
 
 
