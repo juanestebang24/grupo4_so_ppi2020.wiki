@@ -16,6 +16,6 @@ Se va a desarrollar una aplicación con las  palabras de mayor uso para establec
 
 
 ## validación:
-
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/validacio.jpg)
 
 
