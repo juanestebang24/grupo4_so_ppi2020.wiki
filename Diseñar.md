@@ -11,7 +11,7 @@
 https://marvelapp.com/prototype/79676hg/screen/71514304
 
 ## Validación de usuario
-![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/validacio.jpg)
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/Validacion2.jpg?raw=true)
 
 ## OOUX
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/OOUX.jpeg)
