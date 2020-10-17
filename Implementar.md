@@ -16,6 +16,7 @@ URL
 
 
 # Modelo Lógico de datos
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/modelo%20logico.jpg)
 
 
 
