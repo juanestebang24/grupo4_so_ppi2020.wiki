@@ -3,7 +3,7 @@
 URL
 
 # Modelo entidad relación
-![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/mapa.PNG)
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/entidad%20relacion.jpg)
 
 
 
