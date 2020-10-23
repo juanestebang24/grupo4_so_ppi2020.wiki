@@ -3,7 +3,7 @@
 URL(https://codesandbox.io/s/prod-sea-4r1u4)
 
 # Modelo entidad relación
-![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/entidad%20relacion.jpg)
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/Untitled%20Diagram%20(1).png)
 
 
 
