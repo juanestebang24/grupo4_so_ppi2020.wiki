@@ -12,6 +12,7 @@ URL(https://codesandbox.io/s/prod-sea-4r1u4)
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend1.PNG)
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend2.PNG)
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend3.PNG)
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend4.PNG)
 
 
 
