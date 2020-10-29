@@ -11,9 +11,8 @@ URL(https://codesandbox.io/s/prod-sea-4r1u4)
 # Documento con la definición de los servicios Backend
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend1.PNG)
 ![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/regis.PNG)
-![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/elimi.PNG)
-![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/backend4.PNG)
-
+![](https://github.com/juanestebang24/grupo4_so_ppi2020/blob/master/Backen%203%2C4.PNG)
+)
 
 
 # Modelo Lógico de datos
